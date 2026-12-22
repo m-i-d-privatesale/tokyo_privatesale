@@ -1,29 +1,19 @@
 <!DOCTYPE html>
 <html lang="ja">
 <head>
-    <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-WFTGZLQRE5"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-WFTGZLQRE5');
-</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>INVITATION - Private Sale</title>
-    
-    <!-- ▼▼▼ 1. Google アナリティクス タグ（G-XXXXXXXXXX を取得した測定IDに変更してください） ▼▼▼ -->
+
+    <!-- Google tag (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-WFTGZLQRE5"></script>
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
 
-      gtag('config', 'G-WFTGZLQRE5');
+        gtag('config', 'G-WFTGZLQRE5');
     </script>
-    <!-- ▲▲▲ ここまで ▲▲▲ -->
 
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
@@ -52,7 +42,7 @@
 <body class="flex items-center justify-center min-h-screen p-2 sm:p-6">
 
     <div class="w-full max-w-[560px] bg-white shadow-2xl px-4 py-10 sm:px-10 sm:py-14 text-center mx-auto my-auto overflow-hidden">
-        
+
         <h1 class="font-invitation text-3xl sm:text-4xl uppercase tracking-[0.2em] font-normal mb-6 text-black nowrap">
             INVITATION
         </h1>
@@ -119,20 +109,22 @@
                 <p class="text-[9.5px] sm:text-[10px] text-gray-800 mb-2 nowrap">
                     <br>※以下より会員登録いただきますと次回よりメールでご招待いたします！
                 </p>
-                <a href="https://krs.bz/m-i-d/m?f=1" target="_blank" rel="noopener noreferrer" 
+
+                <!-- 会員登録クリック計測 -->
+                <a href="https://krs.bz/m-i-d/m?f=1" target="_blank" rel="noopener noreferrer"
+                   onclick="gtag('event', 'click_register', {'event_category': 'register', 'event_label': 'tokyo_click_2612'});"
                    class="text-[12px] font-bold text-black underline hover:opacity-75 transition-opacity nowrap inline-block">
                     ＞＞ 会員登録はこちら ＜＜
                 </a>
 
-                <!-- ▼▼▼ 2. ダウンロード数計測コード（onclickイベントを追加） ▼▼▼ -->
+                <!-- 招待状ダウンロード計測 -->
                 <div class="mt-4">
-                    <a href="img/privatesale_tokyo_invitation.png" download target="_blank" rel="noopener noreferrer" 
-                       onclick="gtag('event', 'download_invitation', {'event_category': 'invitation', 'event_label': 'tokyo_sale_2612'});"
+                    <a href="img/privatesale_tokyo_invitation.png" download target="_blank" rel="noopener noreferrer"
+                       onclick="gtag('event', 'download_invitation', {'event_category': 'invitation', 'event_label': 'tokyo_download_2612'});"
                        class="text-[12px] font-bold text-black underline hover:opacity-75 transition-opacity nowrap inline-block">
                         ＞＞ 招待状ダウンロードはこちら ＜＜
                     </a>
                 </div>
-                <!-- ▲▲▲ ここまで ▲▲▲ -->
             </div>
 
             <br />
